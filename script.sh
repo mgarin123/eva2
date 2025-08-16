@@ -9,6 +9,6 @@ echo "RUN apt-get update && \
    echo 'CMD ["apache2ctl", "-D", "FOREGROUND"]' >> Dockerfile
   
    docker build -t web2 .
-   docker run -t -d -p 8888:8888 --name web2 web2
+   docker run -t -d -p 8888:80 --name web2 web2
    docker ps -a
 
