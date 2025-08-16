@@ -5,10 +5,10 @@ echo "RUN apt-get update && \
         rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*" >> Dockerfile
    
    echo "COPY index.html /var/www/html/" >> Dockerfile
-   echo "EXPOSE 80 " >> Dockerfile
+   echo "EXPOSE 8888 " >> Dockerfile
    echo 'CMD ["apache2ctl", "-D", "FOREGROUND"]' >> Dockerfile
   
    docker build -t web2 .
-   docker run -t -d -p 80:80 --name web2 web2
+   docker run -t -d -p 8888:8888 --name web2 web2
    docker ps -a
 
